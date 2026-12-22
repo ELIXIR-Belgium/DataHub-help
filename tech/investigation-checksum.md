@@ -21,7 +21,7 @@ which is less likely to produce the same checksum for different files.
 SEEK snapshots are usually public and available, so you shouldn't be too worried about uploading to an online service. In many cases the file isn't even uploaded but is checked within
 the browser.
 
-An example is [OnlineMD5](http://onlinemd5.com/)
+An example is [this checksum calculator](https://hashgenerator.co/checksum-calculator), which calculates MD5 and SHA1 without uploading the file.
 
 ### Windows
 
